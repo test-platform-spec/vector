@@ -314,7 +314,7 @@ jobs:
         uses: aws-actions/amazon-ecr-login@v2
 
       - name: Docker Login to ECR
-        uses: docker/login-action@v3
+        uses: docker/login-action@v4
         with:
           registry: ${{ steps.login-ecr.outputs.registry }}
 
@@ -354,7 +354,7 @@ jobs:
         uses: aws-actions/amazon-ecr-login@v2
 
       - name: Docker Login to ECR
-        uses: docker/login-action@v3
+        uses: docker/login-action@v4
         with:
           registry: ${{ steps.login-ecr.outputs.registry }}
 
