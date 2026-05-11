@@ -87,7 +87,7 @@ jobs:
           sudo npm -g install @datadog/datadog-ci
 
       - name: Download JSON artifact from changes.yml
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         if: github.event_name == 'pull_request' || github.event_name == 'merge_group'
         with:
           name: int_tests_changes
