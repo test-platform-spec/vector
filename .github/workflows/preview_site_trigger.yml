@@ -15,7 +15,7 @@ jobs:
 
       # Use GitHub Action to safely validate and store PR information
       - name: Validate and save PR information
-        uses: actions/github-script@v7.0.1
+        uses: actions/github-script@v9.0.0
         with:
           script: |
             const fs = require('fs').promises;
