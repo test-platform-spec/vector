@@ -26,7 +26,7 @@ jobs:
 
       - name: Get PR comment author
         id: comment
-        uses: tspascoal/get-user-teams-membership@v3
+        uses: tspascoal/get-user-teams-membership@v4
         with:
           username: ${{ github.actor }}
           team: 'Vector'
